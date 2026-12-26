@@ -101,7 +101,7 @@ flowchart LR
 ## Contribution activity
 
 <p align="center">
-  <picture><img src="https://github-readme-activity-graph.vercel.app/graph?username=SahilChauhdhari&bg_color=0d1117&color=2CB1FF&line=7F5AF0&point=2CF5A0&area=true&area_color=7F5AF0&hide_border=true" alt="My contribution activity" width="100%"></picture>
+  <picture><img src="https://raw.githubusercontent.com/Sahil-R-Chaudhari/Sahil-R-Chaudhari/output/snake.svg" alt="Snake eating my contribution graph" width="100%"></picture>
 </p>
 
 <p align="center">
